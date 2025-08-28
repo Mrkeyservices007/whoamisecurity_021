@@ -73,7 +73,7 @@ sudo apt update && sudo apt install tar tor curl python3 python3-scapy network-m
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/owerdogan/whoami-project
+   git clone https://github.com/Mrkeyservices007/whoamisecurity_021
    ```
 
 2. Install the tool using the Makefile:
